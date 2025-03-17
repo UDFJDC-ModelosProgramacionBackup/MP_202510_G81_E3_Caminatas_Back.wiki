@@ -1,4 +1,10 @@
 # LasPipsasINC
+1. *Líder:*
+
+- Juan Sebastián López
+
+2. *Sub-Líder:*
+- David Sánchez Acero
 ## Reglas y Repercusiones
 ### Reglas:
 1. *Líder y Líder Sustituto:*
