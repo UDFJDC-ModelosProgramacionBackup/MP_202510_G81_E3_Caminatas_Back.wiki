@@ -1,4 +1,23 @@
-# Nombre y reglas
+# LasPipsasINC
+## Reglas y/o condiciones
+### Reglas:
+⿡ Líder y Líder Sustituto
+Se asignará un líder principal y un líder sustituto, quienes serán responsables de coordinar el trabajo, organizar reuniones y garantizar que se cumplan los plazos.
+
+⿢ Puntualidad en Clases
+Todos los integrantes del grupo deben llegar temprano a clases para aprovechar el tiempo al máximo y resolver dudas con el profesor si es necesario.
+
+⿣ Reuniones Semanales
+El grupo se reunirá cada martes de 8:00 a 10:00 AM para discutir avances, resolver problemas y planificar las siguientes tareas. La asistencia es obligatoria.
+
+⿤ Entrega Anticipada
+Cada miembro debe entregar su parte del trabajo al menos una semana antes de la fecha límite para revisar y corregir errores antes de la entrega final.
+
+⿥ Compromiso y Responsabilidad
+Todos los integrantes deben participar activamente en la investigación, programación y documentación. Si un miembro no cumple con sus tareas, se tomarán medidas dentro del grupo y se informará al profesor si es necesario.
+
+⿦ Calidad del Trabajo
+Se debe seguir un estándar de codificación claro, con documentación adecuada y pruebas de funcionamiento antes de la entrega. Se utilizarán herramientas de control de versiones si es necesario.
 ## Diagrama de clases en pareja
 ### Juan Sebastián López B. 20231020102.
 ### David Ricardo Rico Moreno⁩
