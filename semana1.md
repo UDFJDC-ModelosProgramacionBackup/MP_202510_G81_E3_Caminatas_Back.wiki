@@ -1,4 +1,11 @@
 # LasPipsasINC
+## Integrantes:
+
+- Juan David Rico
+- Juan Sebastián López
+- David Santiago Álvarez
+- David Sánchez Acero
+
 1. *Líder:*
 
 - Juan Sebastián López
