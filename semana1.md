@@ -1,5 +1,5 @@
 # LasPipsasINC
-## Reglas y/o condiciones
+## Reglas y Repercusiones
 ### Reglas:
 1. *Líder y Líder Sustituto:*
 
@@ -24,6 +24,28 @@ Todos los integrantes deben participar activamente en la investigación, program
 6. *Calidad del Trabajo:*
 
 Se debe seguir un estándar de codificación claro, con documentación adecuada y pruebas de funcionamiento antes de la entrega. Se utilizarán herramientas de control de versiones si es necesario.
+
+### Repercusiones
+
+1. *Aviso y Advertencia Inicial:*
+
+Si un miembro no cumple con su parte del trabajo o falta sin justificación a las reuniones, se le notificará para corregir su comportamiento.
+
+2. *Redistribución de Tareas:*
+
+Si el incumplimiento afecta el avance del proyecto, el líder puede reasignar tareas a otros miembros para evitar retrasos. El miembro incumplido deberá compensar el trabajo en otra área.
+
+3. *Reporte en el Grupo:*
+
+Si la situación persiste, el grupo puede discutir el caso en una reunión y tomar una decisión conjunta sobre su permanencia o nivel de responsabilidad en el equipo.
+
+4. *Reducción de Créditos o Participación:*
+
+El miembro que no contribuya adecuadamente podría recibir menos reconocimiento en la evaluación grupal (si el profesor lo permite).
+
+5. *Expulsión del Grupo:*
+
+Como último recurso, si el integrante sigue sin cumplir y afecta el rendimiento general, se le puede excluir del grupo y deberá asumir el trabajo de manera individual.
 
 ## Diagrama de clases en pareja
 ### Juan Sebastián López B. 20231020102.
