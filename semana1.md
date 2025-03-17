@@ -65,6 +65,7 @@ Como último recurso, si el integrante sigue sin cumplir y afecta el rendimiento
 ## Diagrama de clases individual
 ### Juan Sebastián López B.
 ### David Ricardo Rico Moreno
+![Diagrama David Ricardo Moreno](https://github.com/user-attachments/assets/a5472b6a-8045-4772-95d8-8b99ac8d200d)
 ### David Santiago Álvarez
 ![Diagrama David Santiago Alvarez](https://github.com/user-attachments/assets/ad70d7eb-f2a1-4a69-a173-b59faf4d8448)
 ### David Sánchez Acero
