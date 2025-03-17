@@ -40,7 +40,7 @@ Todos los integrantes deben participar activamente en la investigación, program
 
 Se debe seguir un estándar de codificación claro, con documentación adecuada y pruebas de funcionamiento antes de la entrega. Se utilizarán herramientas de control de versiones si es necesario.
 
-### Repercusiones
+### Repercusiones:
 
 1. *Aviso y Advertencia Inicial:*
 
