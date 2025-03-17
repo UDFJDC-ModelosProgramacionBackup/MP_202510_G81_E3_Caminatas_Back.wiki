@@ -64,6 +64,7 @@ Como último recurso, si el integrante sigue sin cumplir y afecta el rendimiento
 
 ## Diagrama de clases individual
 ### Juan Sebastián López B.
+![Copia de Diagrama de clases taller 1 Prog A](https://github.com/user-attachments/assets/2e4bcef7-302b-4388-a711-1f0816c3bc28)
 ### David Ricardo Rico Moreno
 ![Diagrama David Ricardo Moreno](https://github.com/user-attachments/assets/a5472b6a-8045-4772-95d8-8b99ac8d200d)
 ### David Santiago Álvarez
