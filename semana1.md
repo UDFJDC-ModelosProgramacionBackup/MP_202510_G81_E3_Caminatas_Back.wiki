@@ -2,6 +2,7 @@
 ## Reglas y/o condiciones
 ### Reglas:
 1. Líder y Líder Sustituto:
+
 Se asignará un líder principal y un líder sustituto, quienes serán responsables de coordinar el trabajo, organizar reuniones y garantizar que se cumplan los plazos.
 
 2. Puntualidad en Clases:
