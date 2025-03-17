@@ -58,10 +58,14 @@ Como último recurso, si el integrante sigue sin cumplir y afecta el rendimiento
 ## Diagrama de clases individual
 ### Juan Sebastián López B.
 ### David Ricardo Rico Moreno
-### David Santiago Álvarez 
+### David Santiago Álvarez
+![Diagrama David Santiago Alvarez](https://github.com/user-attachments/assets/ad70d7eb-f2a1-4a69-a173-b59faf4d8448)
+### David Sánchez Acero
+![DiagramaClasesCaminata drawio](https://github.com/user-attachments/assets/1b26c8b2-6f9a-4be6-a756-bbc7048c3113)
+
 ## Diagrama de clases en pareja
 ### Juan Sebastián López B. 20231020102.
 ### David Ricardo Rico Moreno⁩
 ![Copia de Diagrama de clases taller 1 Prog A](https://github.com/user-attachments/assets/2e4bcef7-302b-4388-a711-1f0816c3bc28)
-### David Sánchez Acero
+### David Sánchez Acero y David Santiago Álvarez
 ![DiagramaClasesCaminata drawio](https://github.com/user-attachments/assets/5e1ee111-83e6-4454-8b51-7cad332797d2)
