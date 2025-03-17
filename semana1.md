@@ -4,7 +4,9 @@
 - Juan Sebastián López
 
 2. *Sub-Líder:*
+
 - David Sánchez Acero
+
 ## Reglas y Repercusiones
 ### Reglas:
 1. *Líder y Líder Sustituto:*
@@ -53,6 +55,10 @@ El miembro que no contribuya adecuadamente podría recibir menos reconocimiento 
 
 Como último recurso, si el integrante sigue sin cumplir y afecta el rendimiento general, se le puede excluir del grupo y deberá asumir el trabajo de manera individual.
 
+## Diagrama de clases individual
+### Juan Sebastián López B.
+### David Ricardo Rico Moreno
+### David Santiago Álvarez 
 ## Diagrama de clases en pareja
 ### Juan Sebastián López B. 20231020102.
 ### David Ricardo Rico Moreno⁩
